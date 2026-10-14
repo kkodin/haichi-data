@@ -1,0 +1,24 @@
+{
+ "v": 2,
+ "作成": "2026-12-12 21:34",
+ "keys": [
+  {
+   "id": "2d9345c0dcfd",
+   "salt": "kLGHEflRJHwuS97IIXqbGA==",
+   "iter": 1000000,
+   "wrap": "eU0rbafOkVPDf+vv9qSRVGeVHURCi+CsqfhfZxxU3eZhaFkw4aUd50dyk0pu7aU/eNMJemnERkBpjeeb"
+  }
+ ],
+ "files": {
+  "2020.bin": "006b03ad85",
+  "2021.bin": "2caa5e2764",
+  "2022.bin": "7fa97196cd",
+  "2023.bin": "8890eeaee2",
+  "2024.bin": "9fd0740987",
+  "2025.bin": "6a1e29358e",
+  "2026.bin": "9f36c341ab",
+  "add.bin": "aec176cb93",
+  "index.bin": "018edfaf5a",
+  "master.bin": "a447fe4608"
+ }
+}
